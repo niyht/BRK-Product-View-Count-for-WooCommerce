@@ -1,0 +1,17 @@
+#brkpvc-eye-icon {
+    margin-top: 3px;
+    margin-right: 3px;
+    animation: fadePulse 2s infinite ease-in-out; /* Daha yumuşak geçişler için ease-in-out */
+}
+
+@keyframes fadePulse {
+    0% {
+        opacity: 1; /* Tam görünür */
+    }
+    50% {
+        opacity: 0.4; /* Daha şeffaf */
+    }
+    100% {
+        opacity: 1; /* Tam görünür */
+    }
+}
